@@ -17,14 +17,24 @@ app.use((req, res) => {
     });
 });
 
+
 // Centralized error handling
 app.use((err, req, res, next) => {
     console.error(err.stack);
 
+    // Handle invalid JSON
+    if (err instanceof SyntaxError && err.status === 400 && "body" in err) {
+        return res.status(400).json({
+            message: "Invalid JSON format"
+        });
+    }
+
+    // Handle other server errors
     res.status(500).json({
         message: "Internal Server Error"
     });
 });
+
 
 // Start server
 const PORT = 3000;

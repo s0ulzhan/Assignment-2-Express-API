@@ -231,6 +231,14 @@ A temporary test route was used to verify the centralized error-handling middlew
 
 ![Unknown Route](screenshots/10-unknown-route-404.png)
 
+### 10. Invalid JSON Format (400 Bad Request)
+
+An invalid JSON request was sent to the server to test JSON parsing error handling.
+
+Expected result: 400 Bad Request.
+
+![Invalid JSON Format](screenshots/11-invalid-json-400.png)
+
 ## 8. GitHub Repository
 
 The project source code and documentation are available on GitHub:
