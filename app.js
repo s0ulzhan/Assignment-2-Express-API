@@ -6,6 +6,12 @@ const profileRoutes = require("./routes/profileRoutes");
 // Middleware for JSON parsing
 app.use(express.json());
 
+// Temporary route to test 500 error
+app.get("/test-error", (req, res, next) => {
+    next(new Error("Test server error"));
+});
+
+
 // Main routes
 app.use("/api/profiles", profileRoutes);
 
