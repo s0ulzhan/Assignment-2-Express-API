@@ -219,6 +219,8 @@ All API endpoints and error-handling scenarios were tested using Postman.
 **Endpoint:** `/test-error`  
 **Expected result:** 500 Internal Server Error
 
+A temporary test route was used to verify the centralized error-handling middleware. It was removed after testing.
+
 ![Server Error](screenshots/08-server-error-500.png)
 
 ### Test 9: Unknown Route
